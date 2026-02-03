@@ -1,0 +1,7 @@
+file=open("codingal.txt","r")
+lines=file.readlines()
+file.close()
+lines.insert(1,"hello how are you\n")
+file=open("codingal.txt","w")
+file.writelines(lines)
+file.close()
